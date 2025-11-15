@@ -89,3 +89,17 @@ Fungsi yang digunakan adalah **`df.head()`**.
 Cara menyimpan DataFrame (`df`) ke file CSV adalah menggunakan fungsi **`.to_csv()`**.
 Contoh: `df.to_csv("nama_file_baru.csv", index=False)`
 Parameter `index=False` digunakan untuk mencegah indeks baris DataFrame ikut tersimpan sebagai kolom di file CSV.
+
+---
+
+# Output dari Program
+<img width="1920" height="1008" alt="Screenshot 2025-11-15 211554" src="https://github.com/user-attachments/assets/db7d8aa2-0502-4981-8a57-bc70af16ec19" />
+<img width="1920" height="1008" alt="Screenshot 2025-11-15 211606" src="https://github.com/user-attachments/assets/fccf08c6-a2bd-4112-ae0b-d93c8a1ab262" />
+
+---
+
+# Grafik
+<img width="1920" height="1008" alt="Screenshot 2025-11-15 211502" src="https://github.com/user-attachments/assets/986644ac-b709-4da2-a55f-4e6dfbb9a040" />
+<img width="1920" height="1008" alt="Screenshot 2025-11-15 211522" src="https://github.com/user-attachments/assets/0cee2c22-a85d-4aa7-aa50-0b435f63efd7" />
+<img width="1920" height="1008" alt="Screenshot 2025-11-15 211537" src="https://github.com/user-attachments/assets/8b451f5f-830d-4d37-9811-fd3d33bffbbc" />
+
